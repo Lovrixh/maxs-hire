@@ -1,0 +1,52 @@
+# Search engines and AI assistants are welcome to crawl this site.
+User-agent: *
+Allow: /
+Disallow: /thank-you
+Disallow: /thank-you.html
+
+User-agent: Googlebot
+Allow: /
+Disallow: /thank-you
+Disallow: /thank-you.html
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /thank-you
+Disallow: /thank-you.html
+
+User-agent: Bingbot
+Allow: /
+Disallow: /thank-you
+Disallow: /thank-you.html
+
+User-agent: GPTBot
+Allow: /
+Disallow: /thank-you
+Disallow: /thank-you.html
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /thank-you
+Disallow: /thank-you.html
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /thank-you
+Disallow: /thank-you.html
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /thank-you
+Disallow: /thank-you.html
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /thank-you
+Disallow: /thank-you.html
+
+User-agent: Applebot
+Allow: /
+Disallow: /thank-you
+Disallow: /thank-you.html
+
+Sitemap: https://maxshire.nz/sitemap.xml
