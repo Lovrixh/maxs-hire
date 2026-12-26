@@ -190,8 +190,8 @@
   });
 })();
 
-/* Cookie notice. Google Consent Mode starts as "denied" in each page's <head>;
-   Accept turns analytics + ads cookies on, Essential only keeps them off. */
+/* Cookie notice. Google Consent Mode starts as "granted" in each page's <head>,
+   unless the visitor chose Essential only, which turns analytics + ads cookies off. */
 (function () {
   "use strict";
   var KEY = "mh_cookie_choice";
@@ -229,7 +229,7 @@
     note.className = "cookie-note";
     note.setAttribute("aria-label", "Cookie notice");
     note.innerHTML =
-      '<p>OK if we use Google cookies to see how our site and ads are working? <a href="/cookies">Cookie Policy</a> &middot; <a href="/privacy">Privacy Policy</a></p>' +
+      '<p>We use Google cookies to see how our site and ads are working. <a href="/cookies">Cookie Policy</a> &middot; <a href="/privacy">Privacy Policy</a></p>' +
       '<div class="cookie-note__btns">' +
         '<button type="button" class="btn btn--primary" data-choice="accept">Accept</button>' +
         '<button type="button" class="btn btn--ghost" data-choice="essential">Essential only</button>' +

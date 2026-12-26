@@ -595,6 +595,9 @@ img[src*="cat-generator-crane-truck"]{object-position:50% 10%}
 .consent a { color: var(--amber-700); text-decoration: underline; text-underline-offset: 2px; }
 .consent .req { color: var(--red); }
 
+/* Draft line on the 4 legal pages: remove after lawyer sign-off */
+.draft-line strong { color: var(--ink); background: var(--amber-soft); padding: .25rem .55rem; border-radius: 6px; font-size: .85rem; }
+
 /* 2026-12-26 legal pages + footer legal links */
 .legal > :first-child { margin-top: 0; }
 .legal p + p { margin-top: .8rem; }
