@@ -10,10 +10,12 @@
 - Service area: All of Auckland (Central, North Shore, West, East and South Auckland). Delivery quoted by location.
 - Own fleet: Honda EU32i (3.2 kVA), Honda EU70is (7 kVA), Cat 50 kVA diesel trailer (Level 2 sound canopy), Denyo DCA-60USI (60 kVA three-phase and single-phase ultra silent trailer).
 - Larger units on request (hired in, book early): 120 kVA super silent truck, 200 kVA trailer, 300 kVA super silent truck.
-- Accessories: Extension leads, RCD-protected power distribution boards, and cable ramps ($30 + GST each).
+- Accessories: Extension leads, RCD-protected power distribution boards, and cable ramps ($30 + GST ($34.50 incl. GST) each).
 - Hire options: Dry hire (you run it) or operated hire (Max delivers, sets up, runs and refuels it).
 - Commercial, civil & standby power: Temporary power hire for construction sites, planned power shutdowns, cool store backup, emergency breakdowns, events and weddings.
-- Payment & booking: Tailored quote, simple digital rental agreement, and Xero tax invoice. Payment is upfront before delivery — no deposit.
+- Payment & booking: Tailored quote, simple digital rental agreement, and Xero tax invoice. Full payment is due 2 days before the hire or event starts, for everyone including account customers. If booked closer than 2 days out, payment is due at booking.
+- Insurance: customers need their own insurance for hires over $1,000 before GST.
+- GST: all prices are quoted + GST.
 - Electrical safety boundary: Max's Hire is not a registered electrician and never connects generators into building wiring. Any connection into fixed building wiring must be done by a registered electrician.
 
 ## Generators
@@ -43,3 +45,7 @@
 - [Dry hire vs operated hire](https://maxshire.nz/dry-hire.html)
 - [Areas we serve across Auckland](https://maxshire.nz/areas-we-serve.html)
 - [FAQ](https://maxshire.nz/faq.html)
+- [Terms & Conditions](https://maxshire.nz/terms.html)
+- [Refunds & Cancellations](https://maxshire.nz/refunds.html)
+- [Privacy Policy](https://maxshire.nz/privacy.html)
+- [Cookie Policy](https://maxshire.nz/cookies.html)

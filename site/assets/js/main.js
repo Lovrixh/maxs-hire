@@ -189,3 +189,69 @@
     if (e.key === "Escape") closeNav();
   });
 })();
+
+/* Cookie notice. Google Consent Mode starts as "denied" in each page's <head>;
+   Accept turns analytics + ads cookies on, Essential only keeps them off. */
+(function () {
+  "use strict";
+  var KEY = "mh_cookie_choice";
+  var note = null, opener = null;
+
+  function saved() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+
+  function clearGoogleCookies() {
+    var host = location.hostname.split(".");
+    document.cookie.split(";").forEach(function (c) {
+      var name = c.split("=")[0].trim();
+      if (!/^(_ga|_gcl|_gid|_gat)/.test(name)) return;
+      var base = name + "=; Max-Age=0; path=/";
+      document.cookie = base;
+      for (var i = 0; i < host.length - 1; i++) {
+        document.cookie = base + "; domain=." + host.slice(i).join(".");
+      }
+    });
+  }
+
+  function choose(choice) {
+    var v = choice === "accept" ? "granted" : "denied";
+    try { localStorage.setItem(KEY, choice); } catch (e) {}
+    if (typeof gtag === "function") {
+      gtag("consent", "update", { ad_storage: v, ad_user_data: v, ad_personalization: v, analytics_storage: v });
+    }
+    if (v === "denied") clearGoogleCookies();
+    if (note) { note.remove(); note = null; }
+    if (opener) { opener.focus(); opener = null; }
+  }
+
+  function show() {
+    if (note) return;
+    note = document.createElement("section");
+    note.className = "cookie-note";
+    note.setAttribute("aria-label", "Cookie notice");
+    note.innerHTML =
+      '<p>OK if we use Google cookies to see how our site and ads are working? <a href="/cookies">Cookie Policy</a> &middot; <a href="/privacy">Privacy Policy</a></p>' +
+      '<div class="cookie-note__btns">' +
+        '<button type="button" class="btn btn--primary" data-choice="accept">Accept</button>' +
+        '<button type="button" class="btn btn--ghost" data-choice="essential">Essential only</button>' +
+      '</div>';
+    note.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-choice]");
+      if (b) choose(b.getAttribute("data-choice"));
+    });
+    /* Near the top of the page so keyboard users reach it early */
+    var skip = document.querySelector(".skip-link");
+    if (skip) skip.insertAdjacentElement("afterend", note);
+    else document.body.insertBefore(note, document.body.firstChild);
+  }
+
+  document.querySelectorAll("[data-cookie-settings]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      show();
+      opener = b;
+      note.querySelector("button").focus({ preventScroll: true });
+    });
+  });
+
+  var c = saved();
+  if (c !== "accept" && c !== "essential") show();
+})();
